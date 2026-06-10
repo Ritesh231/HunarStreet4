@@ -14,7 +14,7 @@ import Navbar from '../components/Navbar';
 
 const LeadGeneration = () => {
     const [isDemoOpen, setIsDemoOpen] = useState(false);
-    //New
+    //Newest
     return (
         <div className="w-full">
             <Navbar setIsDemoOpen={setIsDemoOpen} isDemoOpen={isDemoOpen} />
