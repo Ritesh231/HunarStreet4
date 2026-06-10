@@ -6,7 +6,7 @@ export default function LandingHero() {
     const navigate = useNavigate();
     return (
         <div id="home"
-            className="w-full bg-white text-slate-800 flex flex-col justify-between  px-4 md:px-6 lg:px-6 select-none relative min-h-screen"
+            className="w-full h-screen overflow-hidden bg-white text-slate-800 flex flex-col justify-between px-4 md:px-6 lg:px-4 select-none relative"
             style={{ fontFamily: "'Segoe UI', sans-serif" }}
         >
             {/* Background Decorative Ellipses */}

@@ -330,17 +330,8 @@ const Recruitment = () => {
         <div className='relative w-full min-h-screen overflow-hidden '>
             <Navbar setIsDemoOpen={setIsDemoOpen} isDemoOpen={isDemoOpen} />
 
-            <img src={blurboll} alt="BlurOval" className='absolute -bottom-32 -left-32 w-96 h-96 object-cover' />
-            <img src={logo} alt="Logo" className='hidden lg:block absolute top-[31px] left-8 w-16 h-16 ' />
-            <button
-                type="button"
-                onClick={() => setIsDemoOpen(true)}
-                className="font-messiri absolute hidden lg:block top-[31px]  z-[9999]  right-8 z-20 inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#FAC207] px-4 py-2 text-base font-semibold text-[#041C3E] shadow-[0_0_25px_rgba(250,194,7,0.55)] transition duration-200 hover:-translate-y-0.5 hover:bg-[#041C3E] hover:text-white lg:px-5 lg:py-3"
-            >
-                {/* <i className="ri-calendar-2-line text-lg"></i> */}
-                Schedule Demo
-            </button>
-            <section id="home" className="min-h-screen grid grid-cols-1 text-center  lg:grid-cols-5 lg:text-left items-center justify-items-center px-12  lg:gap-8   w-full">
+
+            <section id="home" className="min-h-screen grid grid-cols-1 text-center  lg:grid-cols-5 lg:text-left items-center justify-items-center px-12  lg:gap-8  -mt-16 w-full">
 
 
                 <div className='col-span-2  grid items-center justify-items-center lg:items-start lg:justify-items-start gap-4'>
